@@ -6,8 +6,9 @@ sites:
     url: https://panel.motrice.eu
 
 status-website:
-  name: Motrice Service
-  baseUrl: zelriano.motrice.eu/statuts/
+  cname: zelriano.motrice.eu
+  baseUrl: /statuts
+  name: Motrice Service - État des services
   introTitle: "Motrice Service - État des services"
   introMessage: "Suivez ici l'état de nos services."
   theme: dark
