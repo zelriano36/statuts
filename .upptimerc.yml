@@ -7,7 +7,7 @@ sites:
 
 status-website:
   name: Motrice Service
-  baseUrl: /statuts
+  baseUrl: zelriano.motrice.eu/statuts/
   introTitle: "Motrice Service - État des services"
   introMessage: "Suivez ici l'état de nos services."
   theme: dark
