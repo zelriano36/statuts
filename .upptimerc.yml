@@ -6,7 +6,8 @@ sites:
     url: https://panel.motrice.eu
 
 status-website:
-  name: Calagopus
-  introTitle: "Calagopus - État des services"
+  name: Motrice Service
+  baseUrl: /statuts
+  introTitle: "Motrice Service - État des services"
   introMessage: "Suivez ici l'état de nos services."
   theme: dark
