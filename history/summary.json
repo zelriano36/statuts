@@ -5,21 +5,22 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel.motrice.eu.ico",
     "slug": "calagopus-panel",
     "status": "down",
-    "uptime": "86.81%",
-    "uptimeDay": "19.05%",
-    "uptimeWeek": "88.44%",
-    "uptimeMonth": "86.81%",
-    "uptimeYear": "86.81%",
-    "time": 386,
-    "timeDay": 246,
-    "timeWeek": 469,
-    "timeMonth": 386,
-    "timeYear": 386,
+    "uptime": "85.51%",
+    "uptimeDay": "13.83%",
+    "uptimeWeek": "85.61%",
+    "uptimeMonth": "85.51%",
+    "uptimeYear": "85.51%",
+    "time": 389,
+    "timeDay": 434,
+    "timeWeek": 467,
+    "timeMonth": 389,
+    "timeYear": 389,
     "dailyMinutesDown": {
       "2026-12-08": 1178,
       "2026-12-07": 130,
-      "2026-12-20": 1136,
-      "2026-12-19": 29
+      "2026-12-20": 1241,
+      "2026-12-19": 29,
+      "2026-12-21": 180
     }
   }
 ]
